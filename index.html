@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foodpanda Clone</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="hero">
+        <div class="top-bar">
+          <div class="brand">
+            <span>FP</span>
+            <div>
+              <div>Foodpanda</div>
+              <small>Fast delivery, fresh taste</small>
+            </div>
+          </div>
+          <div class="cta">
+            <strong id="cart-count">0</strong> items in cart
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <h1>Delicious meals delivered to your door.</h1>
+          <p>
+            Browse local restaurants, explore trending dishes, and get your
+            favorites hot and fresh in minutes.
+          </p>
+
+          <div class="search-card">
+            <form id="search-form">
+              <label for="location">Delivery Location</label>
+              <input id="location" type="text" placeholder="Enter your address" />
+              <label for="food-type">What do you feel like eating?</label>
+              <select id="food-type">
+                <option>Pizza</option>
+                <option>Burgers</option>
+                <option>Sushi</option>
+                <option>Thai</option>
+                <option>Desserts</option>
+              </select>
+              <button class="primary" type="submit" style="width:100%; margin-top: 12px;">Search Restaurants</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="section-heading">
+          <h2>Top picks for you</h2>
+          <small>Fast delivery, top-rated restaurants</small>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="card menu-item">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80" alt="Sushi bowl" />
+            <div class="card-body">
+              <h3>Salmon Sushi Set</h3>
+              <p>Fresh salmon with premium rice and veggies.</p>
+              <div class="price">$12.90</div>
+            </div>
+            <div class="card-footer">
+              <button class="primary">Add to cart</button>
+              <span>15 min</span>
+            </div>
+          </article>
+
+          <article class="card menu-item">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80" alt="Burger" />
+            <div class="card-body">
+              <h3>Cheesy Beef Burger</h3>
+              <p>Juicy grilled patty with melted cheddar and crispy fries.</p>
+              <div class="price">$10.50</div>
+            </div>
+            <div class="card-footer">
+              <button class="primary">Add to cart</button>
+              <span>12 min</span>
+            </div>
+          </article>
+
+          <article class="card menu-item">
+            <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=800&q=80" alt="Pasta" />
+            <div class="card-body">
+              <h3>Creamy Pasta</h3>
+              <p>Rich tomato cream sauce with herbs and parmesan.</p>
+              <div class="price">$9.80</div>
+            </div>
+            <div class="card-footer">
+              <button class="primary">Add to cart</button>
+              <span>11 min</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section style="margin-top: 40px;">
+        <div class="section-heading">
+          <h2>Your quick stats</h2>
+          <small>Delivery speed & trending items</small>
+        </div>
+
+        <div class="stats">
+          <div class="stat-item">
+            <strong>4.9★</strong>
+            <span>Average rating from happy customers</span>
+          </div>
+          <div class="stat-item">
+            <strong>25 min</strong>
+            <span>Typical delivery time in your area</span>
+          </div>
+          <div class="stat-item">
+            <strong>120+ restaurants</strong>
+            <span>Available right now near you</span>
+          </div>
+        </div>
+      </section>
+
+      <section style="margin-top: 40px; text-align: center;">
+        <button id="order-button" class="primary">Order now</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>Simple Foodpanda-style website demo · Built for quick ordering flow</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
